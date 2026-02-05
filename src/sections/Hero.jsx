@@ -29,37 +29,44 @@ function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen pl-24 flex flex-col justify-center items-center text-center
-                 bg-gradient-to-br from-black via-gray-950 to-gray-900 text-white px-6"
+      className="min-h-screen flex items-center justify-center bg-gradient-to-br from-black via-gray-950 to-gray-900 text-white px-6"
     >
-      <h1 className="text-4xl md:text-6xl font-bold leading-tight">
-        Hi, I’m <span className="text-blue-500">Boirose</span> 🚀
-      </h1>
+      <div className="w-full max-w-4xl text-center">
+        <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight">
+          Hi, I’m <span className="text-blue-500">Boirose</span>
+        </h1>
 
-      <p className="mt-4 max-w-2xl text-gray-300 text-base md:text-lg">
-        From Terraform to Kubernetes — I design, automate, and secure cloud infrastructure.
-      </p>
+        <p className="mt-6 text-lg md:text-2xl font-semibold text-gray-200">
+          From Terraform to Kubernetes — I design, automate, and secure the cloud.
+        </p>
 
-      <div className="mt-8 flex gap-4">
-        <a
-          href="#projects"
-          className="bg-blue-500 hover:bg-blue-600 px-6 py-3 rounded-full font-medium transition"
-        >
-          View My Work
-        </a>
+        <div className="mt-10 flex items-center justify-center gap-4 flex-wrap">
+          <a
+            href="/resume.pdf"
+            className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold transition"
+          >
+            Download Resume
+          </a>
+        </div>
 
-        <a
-          href="#contact"
-          className="border border-gray-600 hover:border-gray-400 px-6 py-3 rounded-full font-medium transition"
-        >
-          Contact Me
-        </a>
+        <div className="mt-8 flex items-center justify-center gap-5 text-gray-200">
+          <a href="https://github.com/" target="_blank" className="hover:text-white transition">
+            GitHub
+          </a>
+          <a href="https://linkedin.com/" target="_blank" className="hover:text-white transition">
+            LinkedIn
+          </a>
+          <a href="mailto:youremail@example.com" className="hover:text-white transition">
+            Email
+          </a>
+        </div>
       </div>
     </section>
   )
 }
 
 export default Hero
+
 
 
 
